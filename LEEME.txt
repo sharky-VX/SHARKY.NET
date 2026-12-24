@@ -1,0 +1,14 @@
+SHARKY.NET v1.0 - Android 11+, sin root
+
+Generar el APK desde el teléfono:
+1. Crea un repositorio en github.com y sube SHARKY-NET.zip tal cual.
+2. Add file > Create new file, nombre: .github/workflows/apk.yml
+   pega el contenido de apk.yml y guarda.
+3. Pestaña Actions > espera el check verde > abre la ejecución
+   > descarga "SHARKY-NET-apk" > descomprime e instala.
+
+Login: usuario y contraseña que definiste (están en LoginActivity.java).
+Usa RESTAURAR TODO antes de desinstalar.
+Si la pantalla queda mal y no puedes tocar nada: espera 15 s sin confirmar.
+Si ya habías confirmado, abre la app y toca RESTAURAR TODO. Por ADB:
+   wm size reset ; wm density reset
